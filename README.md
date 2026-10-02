@@ -1,3 +1,11 @@
+# Three.js Skills（ZCode 插件包装）
+
+> 本仓库是 [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills)（MIT）的 ZCode 插件包装：仅添加根 `marketplace.json` 与 `.zcode-plugin/plugin.json`，技能内容随上游同步（`git pull upstream main`）。
+
+**ZCode 安装**：设置 → 插件管理 → 发现 → + 添加市场 `https://github.com/r-y-ren/threejs-skills.git`，然后安装 threejs-skills 插件。
+
+---
+
 # Three.js Skills for Claude Code
 
 A curated collection of Three.js skill files that provide Claude Code with foundational knowledge for creating 3D elements and interactive experiences.

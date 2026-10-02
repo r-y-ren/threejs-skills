@@ -1,0 +1,15 @@
+{
+  "name": "threejs-skills",
+  "description": "Three.js 基础知识技能集（10 技能）：场景与相机基础、几何体、材质、纹理、光照、动画、着色器、后期处理、加载器、交互。上游 cloudai-x/threejs-skills 的 ZCode 插件包装。",
+  "owner": {
+    "name": "r-y-ren"
+  },
+  "plugins": [
+    {
+      "name": "threejs-skills",
+      "description": "十个 Three.js 专题技能：threejs-fundamentals（场景/相机/渲染器）、threejs-geometry、threejs-materials、threejs-textures、threejs-lighting、threejs-animation、threejs-shaders、threejs-postprocessing、threejs-loaders、threejs-interaction。",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
